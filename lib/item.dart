@@ -1,0 +1,15 @@
+class Item {
+  int id;
+  String name;
+
+  Item(this.id, this.name);
+
+  int get ItemID => id;
+  String get itemName => name;
+
+  @override
+  String toString() {
+    // TODO: implement toString
+    return '$id: $name';
+  }
+}
